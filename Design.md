@@ -1,6 +1,3 @@
-> [!NOTE]
-> Generated from [`docs/design/README.md`](https://github.com/octalmesh/octalfont/blob/release/docs/design/README.md). Edit it there; changes made here are overwritten.
-
 # Design Overview of OctalFont
 
 OctalFont is a geometric, constraint-driven typeface family built as part of

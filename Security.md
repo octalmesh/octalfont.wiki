@@ -1,6 +1,3 @@
-> [!NOTE]
-> Generated from [`docs/SECURITY.md`](https://github.com/octalmesh/octalfont/blob/release/docs/SECURITY.md). Edit it there; changes made here are overwritten.
-
 <!--suppress HtmlDeprecatedAttribute -->
 <h1 align="center">Security Policy</h1>
 

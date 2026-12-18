@@ -1,6 +1,3 @@
-> [!NOTE]
-> Generated from [`docs/CODE_OF_CONDUCT.md`](https://github.com/octalmesh/octalfont/blob/release/docs/CODE_OF_CONDUCT.md). Edit it there; changes made here are overwritten.
-
 <!--suppress HtmlDeprecatedAttribute -->
 <h1 align="center">Contributor Covenant Code of Conduct</h1>
 

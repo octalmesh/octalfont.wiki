@@ -1,6 +1,3 @@
-> [!NOTE]
-> Generated from [`docs/CONTRIBUTING.md`](https://github.com/octalmesh/octalfont/blob/release/docs/CONTRIBUTING.md). Edit it there; changes made here are overwritten.
-
 <!--suppress HtmlDeprecatedAttribute -->
 <h1 align="center">Contributing</h1>
 

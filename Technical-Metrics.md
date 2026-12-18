@@ -1,6 +1,3 @@
-> [!NOTE]
-> Generated from [`docs/technical/metrics.md`](https://github.com/octalmesh/octalfont/blob/release/docs/technical/metrics.md). Edit it there; changes made here are overwritten.
-
 # Metrics
 
 All values are font units on a **1000 UPM** grid. A family sets them in

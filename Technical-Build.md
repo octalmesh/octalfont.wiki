@@ -1,6 +1,3 @@
-> [!NOTE]
-> Generated from [`docs/technical/build.md`](https://github.com/octalmesh/octalfont/blob/release/docs/technical/build.md). Edit it there; changes made here are overwritten.
-
 # Building the Fonts
 
 Fonts are built with the `octalfont` command-line tool from the SVG drawings

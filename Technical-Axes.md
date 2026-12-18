@@ -1,6 +1,3 @@
-> [!NOTE]
-> Generated from [`docs/technical/axes.md`](https://github.com/octalmesh/octalfont/blob/release/docs/technical/axes.md). Edit it there; changes made here are overwritten.
-
 # Axes
 
 OctalFont follows the [OpenType variable font](https://docs.microsoft.com/typography/opentype/spec/dvaraxisreg)

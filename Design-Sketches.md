@@ -1,6 +1,3 @@
-> [!NOTE]
-> Generated from [`docs/design/sketches/README.md`](https://github.com/octalmesh/octalfont/blob/release/docs/design/sketches/README.md). Edit it there; changes made here are overwritten.
-
 # Design Sketches
 
 Every OctalFont glyph originates as a pencil drawing in a physical sketchbook.

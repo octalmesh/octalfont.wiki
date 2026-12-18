@@ -1,6 +1,3 @@
-> [!NOTE]
-> Generated from [`docs/RELEASING.md`](https://github.com/octalmesh/octalfont/blob/release/docs/RELEASING.md). Edit it there; changes made here are overwritten.
-
 <!--suppress HtmlDeprecatedAttribute, HtmlUnknownTarget -->
 <h1 id="title" align="center">Releasing</h1>
 

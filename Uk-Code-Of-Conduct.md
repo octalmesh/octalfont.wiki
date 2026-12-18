@@ -1,6 +1,3 @@
-> [!NOTE]
-> Generated from [`docs/uk/CODE_OF_CONDUCT.md`](https://github.com/octalmesh/octalfont/blob/release/docs/uk/CODE_OF_CONDUCT.md). Edit it there; changes made here are overwritten.
-
 <!--suppress HtmlDeprecatedAttribute -->
 <h1 align="center">Угода учасників - Кодекс поведінки</h1>
 

@@ -1,6 +1,3 @@
-> [!NOTE]
-> Generated from [`docs/technical/configuration.md`](https://github.com/octalmesh/octalfont/blob/release/docs/technical/configuration.md). Edit it there; changes made here are overwritten.
-
 # Configuration
 
 A font repository is described by three small files. Everything else in

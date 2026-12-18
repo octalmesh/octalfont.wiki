@@ -1,6 +1,3 @@
-> [!NOTE]
-> Generated from [`docs/uk/ACCESSIBILITY.md`](https://github.com/octalmesh/octalfont/blob/release/docs/uk/ACCESSIBILITY.md). Edit it there; changes made here are overwritten.
-
 <!--suppress HtmlDeprecatedAttribute -->
 <h1 align="center">Доступність</h1>
 

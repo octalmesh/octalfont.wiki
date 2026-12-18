@@ -1,6 +1,3 @@
-> [!NOTE]
-> Generated from [`docs/README.md`](https://github.com/octalmesh/octalfont/blob/release/docs/README.md). Edit it there; changes made here are overwritten.
-
 # OctalFont Documentation
 
 Welcome to the **OctalFont** documentation.

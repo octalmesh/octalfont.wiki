@@ -1,6 +1,3 @@
-> [!NOTE]
-> Generated from [`docs/technical/architecture.md`](https://github.com/octalmesh/octalfont/blob/release/docs/technical/architecture.md). Edit it there; changes made here are overwritten.
-
 # Architecture
 
 Dependencies point downwards only: a layer never imports the ones above it.

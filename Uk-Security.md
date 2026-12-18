@@ -1,6 +1,3 @@
-> [!NOTE]
-> Generated from [`docs/uk/SECURITY.md`](https://github.com/octalmesh/octalfont/blob/release/docs/uk/SECURITY.md). Edit it there; changes made here are overwritten.
-
 <!--suppress HtmlDeprecatedAttribute -->
 <h1 align="center">Політика безпеки</h1>
 

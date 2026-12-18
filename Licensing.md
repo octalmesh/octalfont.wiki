@@ -1,6 +1,3 @@
-> [!NOTE]
-> Generated from [`docs/licensing.md`](https://github.com/octalmesh/octalfont/blob/release/docs/licensing.md). Edit it there; changes made here are overwritten.
-
 # Licensing
 
 OctalFont uses a **split-license** model that separates the tooling code from

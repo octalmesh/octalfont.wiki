@@ -1,6 +1,3 @@
-> [!NOTE]
-> Generated from [`docs/development.md`](https://github.com/octalmesh/octalfont/blob/release/docs/development.md). Edit it there; changes made here are overwritten.
-
 # Development Guide
 
 Everything needed to go from an empty computer to a built font.
