@@ -146,3 +146,7 @@ same license applicable to the part of the project you are contributing to.
   Thank you for helping improve OctalFont ❤️<br />
   Even the strictest typography benefits from precise feedback.
 </h6>
+
+---
+
+_Generated from [`docs/CONTRIBUTING.md`](https://github.com/octalmesh/octalfont/blob/release/docs/CONTRIBUTING.md). Edit that file; changes made in the wiki are overwritten._

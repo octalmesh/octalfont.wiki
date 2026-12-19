@@ -60,3 +60,7 @@ Ukrainian versions of the community files are in [`uk/`](https://github.com/octa
 > [!TIP]
 > GitHub generates a table of contents from the headings of each page. Click the
 > **Outline** icon in the top-right corner of any file to jump between sections.
+
+---
+
+_Generated from [`docs/README.md`](https://github.com/octalmesh/octalfont/blob/release/docs/README.md). Edit that file; changes made in the wiki are overwritten._

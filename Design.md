@@ -75,3 +75,7 @@ properties of the material it is named after:
 - [Axes](Technical-Axes)
 - [Building the Font](Technical-Build)
 - [Configuration](Technical-Configuration)
+
+---
+
+_Generated from [`docs/design/README.md`](https://github.com/octalmesh/octalfont/blob/release/docs/design/README.md). Edit that file; changes made in the wiki are overwritten._

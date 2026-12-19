@@ -70,3 +70,7 @@ the appropriate UFO master under `sources/ufo/` (see
 - [Axes](Technical-Axes)
 - [Building the Font](Technical-Build)
 - [Configuration](Technical-Configuration)
+
+---
+
+_Generated from [`docs/design/sketches/README.md`](https://github.com/octalmesh/octalfont/blob/release/docs/design/sketches/README.md). Edit that file; changes made in the wiki are overwritten._

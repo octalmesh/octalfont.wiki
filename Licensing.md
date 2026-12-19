@@ -73,3 +73,7 @@ are not already in `AUTHORS.txt`. An empty placeholder is flagged by
 - [Axes](Technical-Axes)
 - [Building the Fonts](Technical-Build)
 - [Configuration](Technical-Configuration)
+
+---
+
+_Generated from [`docs/licensing.md`](https://github.com/octalmesh/octalfont/blob/release/docs/licensing.md). Edit that file; changes made in the wiki are overwritten._

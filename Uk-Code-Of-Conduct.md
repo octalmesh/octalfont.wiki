@@ -142,3 +142,7 @@
 поширених запитань за посиланням <https://www.contributor-covenant.org/faq/>.
 Переклади доступні за адресою
 <https://www.contributor-covenant.org/translations/>.
+
+---
+
+_Generated from [`docs/uk/CODE_OF_CONDUCT.md`](https://github.com/octalmesh/octalfont/blob/release/docs/uk/CODE_OF_CONDUCT.md). Edit that file; changes made in the wiki are overwritten._

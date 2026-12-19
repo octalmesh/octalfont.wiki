@@ -154,3 +154,7 @@ Pull request’и, що стосуються коду (скрипти збірк
   Дякуємо за допомогу в покращенні OctalFont ❤️<br />
   Навіть найсуворіша типографія виграє від точного зворотного зв’язку.
 </h6>
+
+---
+
+_Generated from [`docs/uk/CONTRIBUTING.md`](https://github.com/octalmesh/octalfont/blob/release/docs/uk/CONTRIBUTING.md). Edit that file; changes made in the wiki are overwritten._

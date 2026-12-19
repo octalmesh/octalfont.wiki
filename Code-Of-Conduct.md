@@ -141,3 +141,7 @@ by [Mozilla's code of conduct enforcement ladder](https://github.com/mozilla/inc
 For answers to common questions about this code of conduct, see the FAQ at
 <https://www.contributor-covenant.org/faq>. Translations are available at
 <https://www.contributor-covenant.org/translations>.
+
+---
+
+_Generated from [`docs/CODE_OF_CONDUCT.md`](https://github.com/octalmesh/octalfont/blob/release/docs/CODE_OF_CONDUCT.md). Edit that file; changes made in the wiki are overwritten._

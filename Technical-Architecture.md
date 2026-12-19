@@ -25,3 +25,7 @@ config/  glyphs/  gf.py  errors.py         the shared domain
 
 Ruff enforces Google-style docstrings (`D`) and rejects unnamed values in
 comparisons (`PLR2004`).
+
+---
+
+_Generated from [`docs/technical/architecture.md`](https://github.com/octalmesh/octalfont/blob/release/docs/technical/architecture.md). Edit that file; changes made in the wiki are overwritten._

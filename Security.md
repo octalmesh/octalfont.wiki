@@ -75,3 +75,7 @@ Third-party services and dependencies follow their own security policies.
 
 <h6 align="center">Security research helps keep OctalFont reliable and boring -
 exactly how security should be</h6>
+
+---
+
+_Generated from [`docs/SECURITY.md`](https://github.com/octalmesh/octalfont/blob/release/docs/SECURITY.md). Edit that file; changes made in the wiki are overwritten._

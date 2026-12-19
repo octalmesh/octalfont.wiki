@@ -194,3 +194,7 @@ svg:
 ```
 
 This affects the font as well as the assets.
+
+---
+
+_Generated from [`docs/technical/configuration.md`](https://github.com/octalmesh/octalfont/blob/release/docs/technical/configuration.md). Edit that file; changes made in the wiki are overwritten._

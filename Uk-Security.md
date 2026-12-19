@@ -73,3 +73,7 @@ discussion або pull request**.
 
 <h6 align="center">Дослідження безпеки допомагають зробити OctalFont надійним і
 нудним - саме такою й має бути безпека</h6>
+
+---
+
+_Generated from [`docs/uk/SECURITY.md`](https://github.com/octalmesh/octalfont/blob/release/docs/uk/SECURITY.md). Edit that file; changes made in the wiki are overwritten._

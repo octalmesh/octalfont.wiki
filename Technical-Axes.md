@@ -44,3 +44,7 @@ The designspace and the `gftools` configuration are **generated**; never edit th
 - [Axes](Technical-Axes)
 - [Building the Fonts](Technical-Build)
 - [Configuration](Technical-Configuration)
+
+---
+
+_Generated from [`docs/technical/axes.md`](https://github.com/octalmesh/octalfont/blob/release/docs/technical/axes.md). Edit that file; changes made in the wiki are overwritten._

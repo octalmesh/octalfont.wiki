@@ -55,16 +55,20 @@ uv run octalfont -C fonts/titan check
 | Command                      | What it does                                                                       |
 |------------------------------|------------------------------------------------------------------------------------|
 | `octalfont sources`          | `sources/svg` -> UFO masters, composite glyphs, designspace and `config.yaml`      |
-| `octalfont check`            | legal files, vertical metrics and glyph-set coverage                               |
+| `octalfont check`            | legal files, metrics and glyph-set coverage, from SVGs rebuilt in memory           |
+| `octalfont check --cached`   | the same, but reads the `.ufo` on disk instead of rebuilding                       |
 | `octalfont check --missing`  | the same, plus the names of every missing glyph                                    |
-| `octalfont build`            | `sources` + gftools builder + `meta` table; output in `fonts/`                     |
+| `octalfont build`            | `sources` + gftools builder + `meta` table in every TTF, OTF and WOFF2 in `fonts/` |
 | `octalfont package`          | zips `fonts/` and the legal files into `dist/<Family>-vX.YYY.zip`                  |
 | `octalfont npm`              | builds the npm package (`dist/npm/<slug>/`: WOFF2 per script, CSS, `package.json`) |
-| `octalfont postprocess FILE` | adds the `meta` table to an already built TTF                                      |
+| `octalfont postprocess FILE` | adds the `meta` table to built TTF, OTF or WOFF2 files                               |
 | `octalfont doctor`           | which `octalfont` runs and what the environment lacks                              |
 | `octalfont release ...`      | changesets, versioning and release gates, see [RELEASING.md](Releasing)   |
 
 `check` exits with a non-zero status only on `FAIL`; `WARN` lines are advisory.
+
+Exit codes of every command: `0` success, `1` a check failed, `2` bad project or
+configuration, `3` a required tool (gftools) is missing, `4` an external build failed.
 
 ## Typical session
 
@@ -135,3 +139,7 @@ SOURCE_DATE_EPOCH=0 octalfont build
 - [Axes](Technical-Axes)
 - [Building the Fonts](Technical-Build)
 - [Configuration](Technical-Configuration)
+
+---
+
+_Generated from [`docs/technical/build.md`](https://github.com/octalmesh/octalfont/blob/release/docs/technical/build.md). Edit that file; changes made in the wiki are overwritten._

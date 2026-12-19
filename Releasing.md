@@ -249,3 +249,7 @@ octalfont release previous VERSION                            # highest tag belo
 <h6 align="center">
   Small releases, verified behavior, boring rollbacks.
 </h6>
+
+---
+
+_Generated from [`docs/RELEASING.md`](https://github.com/octalmesh/octalfont/blob/release/docs/RELEASING.md). Edit that file; changes made in the wiki are overwritten._

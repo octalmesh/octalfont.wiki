@@ -67,3 +67,7 @@ Low-effort, vague, or off-topic issues may be closed without response.
 #
 
 <h6 align="center">Clear reports, clear scope, clear expectations</h6>
+
+---
+
+_Generated from [`docs/SUPPORT.md`](https://github.com/octalmesh/octalfont/blob/release/docs/SUPPORT.md). Edit that file; changes made in the wiki are overwritten._

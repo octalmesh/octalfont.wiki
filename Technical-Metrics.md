@@ -58,3 +58,7 @@ are computed from the tallest and deepest glyph of the whole family.
 - [Axes](Technical-Axes)
 - [Building the Fonts](Technical-Build)
 - [Configuration](Technical-Configuration)
+
+---
+
+_Generated from [`docs/technical/metrics.md`](https://github.com/octalmesh/octalfont/blob/release/docs/technical/metrics.md). Edit that file; changes made in the wiki are overwritten._

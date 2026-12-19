@@ -64,3 +64,7 @@ OctalFont прагне зробити створення та використа
   Доступність є високим пріоритетом для OctalFont.<br />
   Якщо маєте ідеї або відгуки, напишіть нам.
 </h6>
+
+---
+
+_Generated from [`docs/uk/ACCESSIBILITY.md`](https://github.com/octalmesh/octalfont/blob/release/docs/uk/ACCESSIBILITY.md). Edit that file; changes made in the wiki are overwritten._

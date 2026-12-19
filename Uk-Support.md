@@ -66,3 +66,7 @@
 #
 
 <h6 align="center">Чіткі звіти, чіткі межі, чіткі очікування</h6>
+
+---
+
+_Generated from [`docs/uk/SUPPORT.md`](https://github.com/octalmesh/octalfont/blob/release/docs/uk/SUPPORT.md). Edit that file; changes made in the wiki are overwritten._

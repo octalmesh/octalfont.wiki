@@ -129,3 +129,7 @@ Pull requests target `dev`. See [CONTRIBUTING.md](Contributing) and
 | `pycairo` fails to build (macOS, Linux)   | install cairo (step 1)                                     |
 | the environment seems broken              | delete the `.venv` folder and run the command again        |
 | CI: "Generated sources are stale"         | `uv run poe font <name> sources`, then commit `sources/`   |
+
+---
+
+_Generated from [`docs/development.md`](https://github.com/octalmesh/octalfont/blob/release/docs/development.md). Edit that file; changes made in the wiki are overwritten._

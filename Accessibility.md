@@ -65,3 +65,7 @@ please let us know:
   Accessibility is a big priority for OctalFont.<br />
   If you have ideas or feedback, please reach out.
 </h6>
+
+---
+
+_Generated from [`docs/ACCESSIBILITY.md`](https://github.com/octalmesh/octalfont/blob/release/docs/ACCESSIBILITY.md). Edit that file; changes made in the wiki are overwritten._
